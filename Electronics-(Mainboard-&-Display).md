@@ -1,1 +1,5 @@
-*placeholder*
+# Electronics
+### Mainboard:
+
+### Display:
+
