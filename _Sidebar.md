@@ -2,6 +2,6 @@ Meta:
 ---
 - [Home](Home)
 
-Misc.:
+Accessories:
 ---
 - [Filament Holder](Filament-Holder)
