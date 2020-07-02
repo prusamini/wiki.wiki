@@ -1,5 +1,0 @@
-# Electronics
-### Mainboard:
-
-### Display:
-
