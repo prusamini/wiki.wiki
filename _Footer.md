@@ -1,5 +1,7 @@
-[Discord Server](https://www.discord.gg/gXupJAf) 
+Links:
+---
+- [Discord Server](https://www.discord.gg/gXupJAf) 
 
-[Trello BOM](https://trello.com/b/IHnQ677R/part-list-bom) 
+- [Trello BOM](https://trello.com/b/IHnQ677R/part-list-bom) 
 
-[Dozuki Instruction Booklet](https://prusamini.dozuki.com/)
+- [Dozuki Instruction Booklet](https://prusamini.dozuki.com/)
