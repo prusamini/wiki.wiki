@@ -1,5 +1,4 @@
-Links:
----
+**Links:**
 - [Discord Server](https://www.discord.gg/gXupJAf) 
 
 - [Trello BOM](https://trello.com/b/IHnQ677R/part-list-bom) 
