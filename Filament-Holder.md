@@ -7,7 +7,7 @@ Screws Needed:
 
 Small Parts Needed:
 ---
-- `625ZZ bearing` (4x)
+- `608ZZ bearing` (4x)
 - *Small Foam Pads* (4x)
 
 Printed Parts Needed:
