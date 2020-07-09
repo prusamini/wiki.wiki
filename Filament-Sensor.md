@@ -13,6 +13,11 @@ Small Parts Needed:
 - `10mm*6mm*2mm magnet` (2x)
 - `7mm OD Ball Bearing` (1x) 
 
+Electronics Needed:
+---
+- `PRUSA IR SENSOR` (1x)
+- *(?)mm Three pin extension cable* (1x)
+
 Printed Parts Needed:
 ---
 - `MINI-fsenzor-box.stl`
