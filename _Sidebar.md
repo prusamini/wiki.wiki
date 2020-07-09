@@ -5,3 +5,4 @@ Meta:
 Accessories:
 ---
 - [Filament Holder](Filament-Holder)
+-[Filament Sensor](Filament-Sensor)
