@@ -1,5 +1,7 @@
 # Filament Sensor
 
+*An optional upgrade from factory that many clones include. Allows the machine to halt at the end of a spool.*
+
 Screws Needed:
 ---
 - `M2*8 socket screw` (1x)
