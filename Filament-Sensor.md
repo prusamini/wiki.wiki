@@ -17,4 +17,4 @@ Printed Parts Needed:
 - `MINI-fsenzor-cover.stl`
 - `MINI-fsenzor-lever.stl`
 
-Please refer to [Filament Sensor Assembly (Community Dozuki)](https://prusamini.dozuki.com/Guide/Filament+Sensor+Assembly/) for assembly instructions.
+Please refer to [Filament Sensor Assembly (Community Dozuki)](https://prusamini.dozuki.com/Guide/Filament+Sensor+Assembly/) for complete instructions.
