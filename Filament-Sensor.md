@@ -16,7 +16,7 @@ Small Parts Needed:
 Electronics Needed:
 ---
 - `PRUSA IR SENSOR` (1x)
-- *(?)mm three pin extension cable* (1x)
+- *(?)mm Three Pin Extension Cable* (1x)
 
 Printed Parts Needed:
 ---
