@@ -1,4 +1,7 @@
 # Filament Holder
+
+*An adjustable spool holder that utilizes bearings for smooth movement.*
+
 Screws Needed:
 ---
 - `M3n hex nut` (4x)
