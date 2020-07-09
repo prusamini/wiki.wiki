@@ -2,3 +2,11 @@
 
 Screws Needed:
 ---
+- `M2*8 socket screw` (1x)
+- `M3*8 socket screw` (1x)
+- `M3*12 socket screw` (3x)
+
+Small Parts Needed:
+---
+- `10mm*6mm*2mm magnet` (2x)
+- `7mm OD Ball Bearing` (1x) 
