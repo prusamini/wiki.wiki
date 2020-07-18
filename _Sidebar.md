@@ -1,6 +1,7 @@
-Meta:
+Info:
 ---
 - [Home](Home)
+- [Overview](Overview)
 
 Accessories:
 ---
