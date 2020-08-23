@@ -1,2 +1,2 @@
-<h1 align="center">prusamini.tk</h1>
-<p align="center"><b><i>This is the new home of our wiki, where you can access detailed part information.</b></i></p>
+# Prusamini.tk
+***Content provided here is a fork of the documentation provided by [Prusa](https://github.com/prusa3d/Original-Prusa-MINI) under the GPLv3.0 license. Since GPLv3.0 is a copyleft license, all content found on this wiki is distributed under the same license.***
