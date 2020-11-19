@@ -1,6 +1,6 @@
 ### Links:
 - [Discord Server](https://www.discord.gg/gXupJAf) 
 
-- [Trello BOM](https://trello.com/b/IHnQ677R/part-list-bom) 
+- [Important Links](https://trello.com/b/nEycv5Wh/guides-howto) 
 
 - [Dozuki Instruction Booklet](https://prusamini.dozuki.com/)
