@@ -1,2 +1,2 @@
 # Prusamini.tk
-***Content provided here is a fork of the documentation provided by [Prusa](https://github.com/prusa3d/Original-Prusa-MINI) under the GPLv3.0 license. Since GPLv3.0 is a copyleft license, all content found on this wiki is distributed under the same license.***
+*A relatively small but active Discord community focused on assisting with and documenting the Prusa MINI 3D printer and its clones.*
