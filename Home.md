@@ -1,2 +1,2 @@
 # Prusamini.tk
-*A medium-sized Discord community focused on assisting with and documenting the Prusa MINI 3D printer and its clones.*
+Every community needs a gathering place, and our humble Discord server is that place for owners of the Prusa Mini. We're striving to stay ahead of the game by providing community-driven resources, a place to chat and get help when issues arise, and a warm community that encourages everyone to explore their interests.
